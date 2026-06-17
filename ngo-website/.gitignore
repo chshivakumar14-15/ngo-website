@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+.DS_Store
+npm-debug.log*
+
+# Generated runtime data (keep folder, ignore contents if you don't want
+# to commit submitted donations/volunteers/emails to version control)
+# Uncomment the next lines if desired:
+# server/data/donations.json
+# server/data/volunteers.json
+# server/data/newsletter.json

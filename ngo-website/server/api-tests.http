@@ -1,0 +1,48 @@
+### HopeForward Foundation — API Test Requests
+### Requires the "REST Client" VS Code extension (humao.rest-client)
+### Click "Send Request" above any block below while the server is running.
+
+### 1. Health check
+GET http://localhost:5000/api/health
+
+### 2. Submit a donation
+POST http://localhost:5000/api/donations
+Content-Type: application/json
+
+{
+  "amount": 1000,
+  "frequency": "one-time",
+  "cause": "education",
+  "donorName": "Test Donor",
+  "donorEmail": "donor@example.com"
+}
+
+### 3. List all donations
+GET http://localhost:5000/api/donations
+
+### 4. Submit a volunteer application
+POST http://localhost:5000/api/volunteers
+Content-Type: application/json
+
+{
+  "name": "Test Volunteer",
+  "phone": "+91 98765 43210",
+  "email": "volunteer@example.com",
+  "city": "Mumbai",
+  "skill": "Teaching & Tutoring",
+  "availability": "Weekends only"
+}
+
+### 5. List all volunteers
+GET http://localhost:5000/api/volunteers
+
+### 6. Subscribe to newsletter
+POST http://localhost:5000/api/newsletter
+Content-Type: application/json
+
+{
+  "email": "subscriber@example.com"
+}
+
+### 7. List all newsletter subscribers
+GET http://localhost:5000/api/newsletter

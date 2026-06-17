@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HopeForward Foundation — Change Begins Here</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <span class="nav__logo-mark">◈</span>
+      <span class="nav__logo-text">HopeForward</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#campaigns">Campaigns</a></li>
+      <li><a href="#volunteer">Volunteer</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#donate" class="nav__cta">Donate Now</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__content">
+      <span class="hero__eyebrow">Est. 2009 · Mumbai, India</span>
+      <h1 class="hero__headline">
+        Every Rupee<br/>
+        <em>Rewrites</em><br/>
+        A Life.
+      </h1>
+      <p class="hero__sub">We connect compassion to action — funding education, healthcare, and livelihoods for 80,000+ families across India.</p>
+      <div class="hero__actions">
+        <a href="#donate" class="btn btn--primary">Make a Donation</a>
+        <a href="#campaigns" class="btn btn--ghost">See Our Work →</a>
+      </div>
+    </div>
+    <div class="hero__ticker">
+      <div class="ticker__track">
+        <span>₹4.2 Cr raised this year</span>
+        <span>·</span>
+        <span>12,400 meals served</span>
+        <span>·</span>
+        <span>3,200 students enrolled</span>
+        <span>·</span>
+        <span>820 surgeries funded</span>
+        <span>·</span>
+        <span>₹4.2 Cr raised this year</span>
+        <span>·</span>
+        <span>12,400 meals served</span>
+        <span>·</span>
+        <span>3,200 students enrolled</span>
+        <span>·</span>
+        <span>820 surgeries funded</span>
+        <span>·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FEATURE 1: IMPACT ════════════════════ -->
+  <section class="impact" id="impact">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Feature 01 — Impact Showcase</span>
+        <h2 class="section-title">Numbers that<br/>don't lie.</h2>
+        <p class="section-desc">Transparent reporting on every initiative we run. Updated monthly.</p>
+      </div>
+      <div class="impact__grid">
+        <div class="impact__card" data-count="80000" data-suffix="+">
+          <div class="impact__card-number" data-target="80000">0</div>
+          <div class="impact__card-suffix">+</div>
+          <p class="impact__card-label">Families Reached</p>
+          <div class="impact__card-bar"><div class="impact__card-fill" style="--w:88%"></div></div>
+        </div>
+        <div class="impact__card" data-count="3200" data-suffix="">
+          <div class="impact__card-number" data-target="3200">0</div>
+          <div class="impact__card-suffix"></div>
+          <p class="impact__card-label">Students in School</p>
+          <div class="impact__card-bar"><div class="impact__card-fill" style="--w:65%"></div></div>
+        </div>
+        <div class="impact__card" data-count="820" data-suffix="">
+          <div class="impact__card-number" data-target="820">0</div>
+          <div class="impact__card-suffix"></div>
+          <p class="impact__card-label">Surgeries Funded</p>
+          <div class="impact__card-bar"><div class="impact__card-fill" style="--w:42%"></div></div>
+        </div>
+        <div class="impact__card" data-count="96" data-suffix="%">
+          <div class="impact__card-number" data-target="96">0</div>
+          <div class="impact__card-suffix">%</div>
+          <p class="impact__card-label">Funds to Ground</p>
+          <div class="impact__card-bar"><div class="impact__card-fill" style="--w:96%"></div></div>
+        </div>
+      </div>
+      <div class="impact__report">
+        <a href="#" class="link-arrow">Download Full Annual Report →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ FEATURE 2: ACTIVE CAMPAIGNS ════════════════ -->
+  <section class="campaigns" id="campaigns">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <span class="label label--dark">Feature 02 — Active Campaigns</span>
+        <h2 class="section-title section-title--light">Where your money<br/>goes today.</h2>
+      </div>
+      <div class="campaigns__grid">
+
+        <article class="campaign-card campaign-card--featured">
+          <div class="campaign-card__badge">URGENT</div>
+          <div class="campaign-card__image" style="background: linear-gradient(135deg, #1a472a 0%, #2d6a4f 100%);">
+            <div class="campaign-card__icon">🏫</div>
+          </div>
+          <div class="campaign-card__body">
+            <span class="campaign-card__category">Education</span>
+            <h3 class="campaign-card__title">Build 10 Classrooms in Raigad</h3>
+            <p class="campaign-card__desc">450 children study under plastic sheets. ₹18 lakh will build permanent, flood-resistant classrooms.</p>
+            <div class="campaign-card__progress">
+              <div class="progress-bar"><div class="progress-fill" style="--p:73%"></div></div>
+              <div class="progress-meta">
+                <span class="progress-raised">₹13.1L raised</span>
+                <span class="progress-goal">Goal: ₹18L</span>
+              </div>
+            </div>
+            <a href="#donate" class="btn btn--primary btn--sm">Fund This →</a>
+          </div>
+        </article>
+
+        <article class="campaign-card">
+          <div class="campaign-card__image" style="background: linear-gradient(135deg, #7b2d00 0%, #c45c26 100%);">
+            <div class="campaign-card__icon">💊</div>
+          </div>
+          <div class="campaign-card__body">
+            <span class="campaign-card__category">Healthcare</span>
+            <h3 class="campaign-card__title">Mobile Clinic for Tribal Villages</h3>
+            <p class="campaign-card__desc">Bringing doctors to 12 villages with zero medical access in Nashik district.</p>
+            <div class="campaign-card__progress">
+              <div class="progress-bar"><div class="progress-fill" style="--p:49%"></div></div>
+              <div class="progress-meta">
+                <span class="progress-raised">₹6.3L raised</span>
+                <span class="progress-goal">Goal: ₹12L</span>
+              </div>
+            </div>
+            <a href="#donate" class="btn btn--outline btn--sm">Fund This →</a>
+          </div>
+        </article>
+
+        <article class="campaign-card">
+          <div class="campaign-card__image" style="background: linear-gradient(135deg, #003366 0%, #1a6fa8 100%);">
+            <div class="campaign-card__icon">🌾</div>
+          </div>
+          <div class="campaign-card__body">
+            <span class="campaign-card__category">Livelihood</span>
+            <h3 class="campaign-card__title">Women's Micro-Enterprise Fund</h3>
+            <p class="campaign-card__desc">Seed capital and training for 200 women to start sustainable small businesses.</p>
+            <div class="campaign-card__progress">
+              <div class="progress-bar"><div class="progress-fill" style="--p:81%"></div></div>
+              <div class="progress-meta">
+                <span class="progress-raised">₹9.7L raised</span>
+                <span class="progress-goal">Goal: ₹12L</span>
+              </div>
+            </div>
+            <a href="#donate" class="btn btn--outline btn--sm">Fund This →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ FEATURE 3: DONATION SECTION ════════════════ -->
+  <section class="donate" id="donate">
+    <div class="container donate__inner">
+      <div class="donate__left">
+        <span class="label">Feature 03 — Donation Portal</span>
+        <h2 class="section-title">Give once.<br/>Or give monthly.</h2>
+        <p class="section-desc">100% of your donation reaches the cause. We cover all operational costs separately.</p>
+        <div class="donate__trust">
+          <div class="trust-badge">🛡️ 80G Tax Exempt</div>
+          <div class="trust-badge">✅ FCRA Approved</div>
+          <div class="trust-badge">🔒 SSL Secured</div>
+        </div>
+        <blockquote class="donate__quote">
+          "₹500/month paid for Priya's textbooks for an entire year."
+          <cite>— Anonymous Donor, Pune</cite>
+        </blockquote>
+      </div>
+      <div class="donate__right">
+        <div class="donate__form-card">
+          <div class="donate__tabs">
+            <button class="donate__tab active" data-tab="one-time">One-Time</button>
+            <button class="donate__tab" data-tab="monthly">Monthly</button>
+          </div>
+          <div class="donate__amounts">
+            <button class="amount-btn" data-amount="500">₹500</button>
+            <button class="amount-btn active" data-amount="1000">₹1,000</button>
+            <button class="amount-btn" data-amount="2500">₹2,500</button>
+            <button class="amount-btn" data-amount="5000">₹5,000</button>
+          </div>
+          <div class="donate__custom">
+            <label for="custom-amount">Or enter amount</label>
+            <div class="donate__input-wrap">
+              <span class="donate__currency">₹</span>
+              <input type="number" id="custom-amount" placeholder="Custom amount" min="100" />
+            </div>
+          </div>
+          <div class="donate__cause">
+            <label for="cause-select">Allocate to cause</label>
+            <select id="cause-select">
+              <option value="">Where needed most</option>
+              <option value="education">Education</option>
+              <option value="health">Healthcare</option>
+              <option value="livelihood">Livelihood</option>
+              <option value="disaster">Disaster Relief</option>
+            </select>
+          </div>
+          <button class="btn btn--primary btn--full" id="donate-btn">
+            Donate ₹<span id="selected-amount">1,000</span> Now
+          </button>
+          <p class="donate__disclaimer">You'll receive an 80G receipt via email within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FEATURE 4: VOLUNTEER FORM ════════════════════ -->
+  <section class="volunteer" id="volunteer">
+    <div class="container">
+      <div class="volunteer__layout">
+        <div class="volunteer__left">
+          <span class="label label--dark">Feature 04 — Volunteer Portal</span>
+          <h2 class="section-title section-title--light">Your time is<br/>powerful too.</h2>
+          <p class="section-desc" style="color:#b0bec5">Join 4,800+ volunteers across 9 states. No experience required — just willingness.</p>
+          <ul class="volunteer__roles">
+            <li>📚 Teaching & Tutoring</li>
+            <li>🏥 Medical Camps</li>
+            <li>💻 Digital Skills Training</li>
+            <li>🎨 Art & Craft Workshops</li>
+            <li>📊 Data & Research Support</li>
+            <li>📷 Field Documentation</li>
+          </ul>
+        </div>
+        <div class="volunteer__right">
+          <form class="volunteer__form" id="volunteer-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="v-name">Full Name *</label>
+                <input type="text" id="v-name" placeholder="Priya Sharma" required />
+              </div>
+              <div class="form-group">
+                <label for="v-phone">Phone *</label>
+                <input type="tel" id="v-phone" placeholder="+91 98765 43210" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="v-email">Email *</label>
+              <input type="email" id="v-email" placeholder="priya@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="v-city">City *</label>
+              <input type="text" id="v-city" placeholder="Mumbai" required />
+            </div>
+            <div class="form-group">
+              <label for="v-skill">Your Skill / Area of Interest *</label>
+              <select id="v-skill" required>
+                <option value="">Select a role</option>
+                <option>Teaching & Tutoring</option>
+                <option>Medical / Healthcare</option>
+                <option>Digital Skills Training</option>
+                <option>Art & Craft Workshops</option>
+                <option>Research & Data</option>
+                <option>Photography / Media</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="v-avail">Availability</label>
+              <select id="v-avail">
+                <option>Weekends only</option>
+                <option>Weekdays only</option>
+                <option>Both weekdays & weekends</option>
+                <option>Remote / Online only</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Join as Volunteer →</button>
+            <p class="form-note">We'll reach out within 48 hours with next steps.</p>
+          </form>
+          <div class="form-success" id="volunteer-success" hidden>
+            <div class="success-icon">✅</div>
+            <h3>You're in!</h3>
+            <p>Our volunteer coordinator will contact you within 48 hours. Welcome to the family.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FEATURE 5: TESTIMONIALS ════════════════════ -->
+  <section class="stories" id="stories">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Feature 05 — Stories & Testimonials</span>
+        <h2 class="section-title">Voices from<br/>the ground.</h2>
+      </div>
+      <div class="stories__carousel" id="carousel">
+        <div class="story-card active">
+          <div class="story-card__avatar">R</div>
+          <blockquote class="story-card__quote">
+            "I was about to drop out of college. HopeForward's scholarship didn't just pay fees — it restored my belief that I belonged in that classroom."
+          </blockquote>
+          <div class="story-card__meta">
+            <strong>Rahul Kumbhar</strong>
+            <span>Engineering Student, Pune — Beneficiary 2022</span>
+          </div>
+        </div>
+        <div class="story-card">
+          <div class="story-card__avatar" style="background:#1a6fa8">S</div>
+          <blockquote class="story-card__quote">
+            "I started my tailoring business with ₹8,000 seed money. Today I employ three women from my village. Change can start that small."
+          </blockquote>
+          <div class="story-card__meta">
+            <strong>Sunita Pawar</strong>
+            <span>Entrepreneur, Nashik — Women's Fund Beneficiary</span>
+          </div>
+        </div>
+        <div class="story-card">
+          <div class="story-card__avatar" style="background:#c45c26">A</div>
+          <blockquote class="story-card__quote">
+            "Volunteering every Sunday for a year changed how I see India. I came to teach English and learned more than I gave. Apply, you won't regret it."
+          </blockquote>
+          <div class="story-card__meta">
+            <strong>Arjun Mehta</strong>
+            <span>Software Engineer, Bangalore — Volunteer since 2021</span>
+          </div>
+        </div>
+      </div>
+      <div class="stories__dots" id="dots">
+        <button class="dot active" data-idx="0"></button>
+        <button class="dot" data-idx="1"></button>
+        <button class="dot" data-idx="2"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ NEWSLETTER ════════════════════════ -->
+  <section class="newsletter">
+    <div class="container newsletter__inner">
+      <div>
+        <h3 class="newsletter__title">Stay connected. Stay informed.</h3>
+        <p class="newsletter__sub">Monthly field reports, impact updates, and stories from our teams.</p>
+      </div>
+      <form class="newsletter__form" id="newsletter-form">
+        <input type="email" placeholder="your@email.com" required />
+        <button type="submit" class="btn btn--primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <span class="nav__logo-mark">◈</span> HopeForward Foundation
+        </div>
+        <p>Reg. No: MH/2009/0032471<br/>FCRA: 083780021 · 80G: DIT/E/2009-10/1024</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Organisation</h4>
+        <a href="#">About Us</a>
+        <a href="#">Our Team</a>
+        <a href="#">Annual Reports</a>
+        <a href="#">Press Kit</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer__col">
+        <h4>Get Involved</h4>
+        <a href="#donate">Donate</a>
+        <a href="#volunteer">Volunteer</a>
+        <a href="#">Corporate CSR</a>
+        <a href="#">Start a Fundraiser</a>
+        <a href="#">Legacy Giving</a>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="mailto:hello@hopeforward.org">hello@hopeforward.org</a>
+        <a href="tel:+912212345678">+91 22 1234 5678</a>
+        <p style="margin-top:0.5rem;font-size:0.8rem;color:#546e7a">
+          302, Harmony House,<br/>Bandra West, Mumbai 400050
+        </p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 HopeForward Foundation. All rights reserved.</p>
+      <div class="footer__legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Grievance Redressal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
